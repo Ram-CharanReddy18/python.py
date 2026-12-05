@@ -1,5 +1,3 @@
-# Atlas practice project
+# Atlas task selection
 
-Atlas is a small task selection example. The default selector currently returns every task, including completed tasks. The explicit `incomplete` mode filters completed tasks.
-
-This practice project uses only dummy task records. The required change is to make unfinished tasks the default while preserving explicit access to all tasks and leaving stored records unchanged.
+By default, Atlas returns only unfinished tasks in their original order. Use explicit `all` mode to return completed and unfinished tasks, also in their original order. Selection filters the returned view; it does not delete or modify the stored task records.
